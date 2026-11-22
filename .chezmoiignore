@@ -5,7 +5,6 @@ shared/**
 
 {{ if eq .chezmoi.os "windows" }}
 .config/mitos
-.config/yazi
 {{ end }}
 
 {{ if ne .chezmoi.os "linux" }}
