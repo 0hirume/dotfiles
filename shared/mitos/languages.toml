@@ -2,6 +2,9 @@
 command = "instar"
 args = ["server"]
 
+[language-server.instar.config.import]
+binding = "const"
+
 [language-server.powershell]
 command = "pwsh"
 args = [
@@ -28,6 +31,10 @@ url = "https://0hirume.github.io/rojo-schema/latest/project.schema.json"
 [[language-server.vscode-json-language-server.config.json.schemas]]
 fileMatch = ["*.model.json"]
 url = "https://0hirume.github.io/rojo-schema/latest/model.schema.json"
+
+[[language-server.vscode-json-language-server.config.json.schemas]]
+fileMatch = ["mcp.json"]
+url = "https://raw.githubusercontent.com/can1357/oh-my-pi/main/packages/coding-agent/src/config/mcp-schema.json"
 
 [[language]]
 name = "blink"
@@ -60,12 +67,13 @@ language-servers = [
 [[language]]
 name = "json"
 language-servers = ["vscode-json-language-server", "oxfmt-language-server"]
-formatter = { command = "oxfmt", args = ["--stdin-filepath", "%{buffer_name}"] }
+file-types = ["json", "jsonl", { glob = ".luaurc" }]
+formatter = { command = "oxfmt", args = ["--stdin-filepath", "%{buffer_name}.json"] }
 
 [[language]]
 name = "jsonc"
 language-servers = ["vscode-json-language-server", "oxfmt-language-server"]
-formatter = { command = "oxfmt", args = ["--stdin-filepath", "%{buffer_name}"] }
+formatter = { command = "oxfmt", args = ["--stdin-filepath", "%{buffer_name}.json"] }
 
 [[language]]
 name = "jsx"

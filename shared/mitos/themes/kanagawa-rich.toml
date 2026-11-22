@@ -1,5 +1,7 @@
 inherits = "kanagawa"
 
+"ui.link" = "lightBlue"
+
 "keyword.storage.type" = { fg = "springViolet1", modifiers = ["italic"] }
 "keyword.storage.modifier" = { fg = "oniViolet", modifiers = ["italic"] }
 
