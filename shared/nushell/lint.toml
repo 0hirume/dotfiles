@@ -1,5 +1,9 @@
 [rules]
+add_label_to_error = "off"
 catch_builtin_error_try = "off"
 dont_mix_different_effects = "off"
+error_make_for_non_fatal = "off"
+main_positional_args_docs = "off"
 max_function_body_length = "off"
 unhandled_external_error = "off"
+wrap_wide_records = "off"
