@@ -1,8 +1,8 @@
 providers:
   tinyModelDevice: gpu
 modelRoles:
-  default: openai-codex/gpt-6.1-sol
-  task: openai-codex/gpt-6.1-sol
+  default: openai-codex/gpt-6.2-sol
+  task: openai-codex/gpt-6.2-sol
   web: openai-codex/gpt-6-luna
   judge: typesafe/jev-latest
 task:
@@ -95,6 +95,7 @@ retry:
       - "@smol"
       - "@default"
 codexResets:
-  autoRedeem: "no"
+  autoRedeem5h: "no"
+  autoRedeemWeekly: "no"
 ask:
   enabled: false
