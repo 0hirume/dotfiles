@@ -3,6 +3,7 @@ theme = "kanagawa-rich"
 [editor]
 border-style = "plain"
 icons = true
+restore-session = false
 shell = ["C:/Users/ohirume/scoop/apps/nu/current/nu.exe", "-c"]
 
 [editor.breadcrumb]
@@ -29,6 +30,9 @@ trim-trailing-whitespace = true
 
 [editor.file-picker]
 hidden = false
+
+[editor.format]
+on-type = true
 
 [editor.indent-guides]
 render = true

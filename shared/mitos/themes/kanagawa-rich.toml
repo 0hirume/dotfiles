@@ -19,3 +19,5 @@ inherits = "kanagawa"
 "punctuation.special" = "sakuraPink"
 
 "string.special" = "lightBlue"
+
+"namespace.builtin" = "waveRed"

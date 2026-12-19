@@ -132,4 +132,4 @@ source = { git = "https://codeberg.org/olgierd/tree-sitter-blink", rev = "9bbbb1
 
 [[grammar]]
 name = "luau"
-source = { git = "https://github.com/0hirume/tree-sitter-luau", rev = "7a2f5b2340e620ccd5ea8e3a6e84262bbc58fb79" }
+source = { git = "https://github.com/0hirume/tree-sitter-luau", rev = "main" }
